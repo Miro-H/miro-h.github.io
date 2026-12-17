@@ -9,7 +9,7 @@ redirect_from:
 
 My research interests are in the intersection of applied cryptography, system security, and privacy. I'm excited about using mathematical techniques for cryptanalysis. I leverage attacks to identify the root causes of cryptography failures in practice, and then build or improve systems to address these failures.
 
-I'm fortunate to work with many amazing people including my PhD advisor @ UC San Diego [Nadia Heninger](https://cseweb.ucsd.edu/~nadiah/){:target="_blank"}, [Kenny Paterson](https://appliedcrypto.ethz.ch/){:target="_blank"}, [Matilda Backendal](https://mbackendal.github.io/){:target="_blank"}, and many other outstanding internal and external collaborators.
+I'm fortunate to do a PhD @ UC San Diego under the supervision of [Nadia Heninger](https://cseweb.ucsd.edu/~nadiah/){:target="_blank"} and had the chance to work with many other amazing collaborators including [Kenny Paterson](https://appliedcrypto.ethz.ch/){:target="_blank"}, [Matilda Backendal](https://mbackendal.github.io/){:target="_blank"}, [David Balbás](https://davidbalbas.github.io/).
 
 ## Selected Publications
 
@@ -61,7 +61,7 @@ I'm fortunate to work with many amazing people including my PhD advisor @ UC San
   {% if idx_mod == 0 %}
   </div>
   {% endif %}
-  
+
   <button type="button" class="btn btn-link mt-2" onclick="window.location.href='/talks/'">show all talks</button>
 </div>
 

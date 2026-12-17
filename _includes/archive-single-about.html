@@ -2,7 +2,9 @@
 
 <li>
 	{{ post.citation }}
-        (<a href="{{ post.blogpost }}" target="_blank">link</a>)
+		{% if post.paperurl -%}
+        	(<a href="{{ post.paperurl }}" target="_blank">link</a>)
+       	{%- endif -%}
 
        	{%- if post.distinction -%}
        	    <b> 🏆 {{ post.distinction }} 🏆</b>

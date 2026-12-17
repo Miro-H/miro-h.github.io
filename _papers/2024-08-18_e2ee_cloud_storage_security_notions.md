@@ -10,5 +10,5 @@ eprint: 'https://eprint.iacr.org/2024/989'
 published: 'yes'
 paperurl: 'https://link.springer.com/chapter/10.1007/978-3-031-68379-4_2'
 citation: 'Matilda Backendal*, Hannah Davis, Felix Günther, Miro Haller*, Kenneth G. Paterson. (2024). &quot;A Formal Treatment of End-to-End Encrypted Cloud Storage&quot;. <i>Crypto 2024</i>'
-spotlight: 'yes'
+spotlight: 'no'
 ---
